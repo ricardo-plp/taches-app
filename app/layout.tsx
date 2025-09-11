@@ -22,8 +22,7 @@ export default function RootLayout({
           </nav>
           {children}
           <footer style={{ marginTop: 32 }} className="small">
-            Exemple éducatif Next.js (App Router) — stockage en mémoire côté
-            serveur.
+          App de taches
           </footer>
         </div>
       </body>
